@@ -17,3 +17,15 @@ Additional ideas to enhance the display:
 - Decorate physical display to incorporate theme
 - If time permits, incorporate more decorative electronic elements to enhance display
 
+<br>
+
+## Components:
+- Arduino
+- LCDs
+- Jumper wires
+
+#### Possible additions:
+- I2C OLED Display Module
+- Buzzers or speakers
+- Colorful LEDs
+
