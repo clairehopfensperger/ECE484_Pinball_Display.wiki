@@ -1,5 +1,5 @@
 ## Project Overview
-I created the game logic for my group's Barbie pinball machine, established a way to communicate between the display and the game field, implemented ball drop detection on the field, and helped decorate the machine.
+I designed and made the Barbie pinball display, created game logic for my group's Barbie pinball machine, established a way to communicate between the display and the game field, implemented ball drop detection on the field, and helped decorate the machine.
 <br><br>
 
 ## Main Features
