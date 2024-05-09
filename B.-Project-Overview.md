@@ -41,7 +41,16 @@ The LCD screen communicates information to the player. Its first message says "W
 <br><br><br>
 
 ## Ball Drop Detection
-Under each of the holes on the field is an IR sensor which is used to detect when the ball falls through. The IR sensors are active low, so they always return a 1 until they are triggered and then return a 0. The IR sensors were simple to set up as they only have three pins and connect directly to power, ground, and an Arduino digital pin.
+Under each of the holes on the field is an IR sensor which is used to detect when the ball falls through. The IR sensors are active low, so they always return a 1 until they are triggered and then return a 0. The IR sensors were simple to set up as they only have three pins and connect directly to power, ground, and an Arduino digital pin. The IR sensor setup image below is from [here](https://circuitdigest.com/microcontroller-projects/interfacing-ir-sensor-module-with-arduino).
+<br>
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/IR-Sensor-With-Arduino-Circuit.png" width = 600>
+  <br>
+  IR sensor setup with Arduino.
+</p>
+<br>
+
 <br><br><br>
 
 ## Machine Display
