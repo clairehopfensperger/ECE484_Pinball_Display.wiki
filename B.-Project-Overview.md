@@ -51,8 +51,6 @@ Under each of the holes on the field is an IR sensor which is used to detect whe
 </p>
 <br>
 
-<br><br><br>
-
 ## Machine Display
 I designed a pinball machine display by using Autodesk Fusion, and I laser-cut it out of clear acrylic at Miami University's Makerspace. I taped pink construction paper to one side of the display and I placed vinyl Barbie stickers that I designed and cut out at the Makerspace on the opposite side of the display. The rectangle cut out in the middle is for the LCD.
 <br>
