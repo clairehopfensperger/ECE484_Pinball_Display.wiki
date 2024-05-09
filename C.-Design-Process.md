@@ -5,6 +5,7 @@
 <li> Design and produce display </li>
 <li> Establish ball drop detection method </li>
 <li> Integrate display with pinball field </li>
+<li> Revise game logic </li>
 </ol>
 <br>
 
