@@ -24,7 +24,42 @@ In this demo 2 video, I have built on the previous V0 setup where now I have an 
 <br><br>
 
 After setting up working SPI communication between two Arduinos with a vague idea of game logic, I could move onto designing and producing the pinball display.
+<br><br><br>
+
+## Display Design (Step 3)
+I wanted to create a nice quality display for our pinball machine that would be a step up from the cardboard piece that came with the kit. I decided to design a display piece on Autodesk Fusion and then laser-cut it out using the Glowforge Laser Cutter in the Miami University [Makerspace](https://libguides.lib.miamioh.edu/create/makerspace).
+<br>
+
+I used this [Fusion 360 Sketch Basics](https://www.youtube.com/watch?v=zxnlBdMTD9Q) video as guidance for designing my display. The middle rectangle is where the LCD screen will fit, and the notches in the bottom left and right of the design are for the display to fit on top of the pinball machine.
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/display_v0.jpg" width = 600>
+  <br>
+  Autodesk Fusion pinball display sketch.
+</p>
+<br>
+
+After designing the display, I laser-cut it out, and I got a clear, acrylic pinball display.
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/display_v1.JPG" width = 600>
+  <br>
+  Laser cut acrylic pinball display.
+</p>
+<br>
+
+To make the display Barbie-themed, I taped pink construction paper to one side of the display and placed vinyl Barbie stickers I created on the opposite side of the display. I made the vinyl stickers with the Silhouette Machine in the [Makerspace](https://libguides.lib.miamioh.edu/create/makerspace).
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/display_v3.JPG" width = 600>
+  <br>
+  Barbie-themed pinball display.
+</p>
 <br><br>
 
-## Display Design
+## Ball Drop Detection (Step 4)
+<br>
+
+## Integration (Step 5)
+
 
