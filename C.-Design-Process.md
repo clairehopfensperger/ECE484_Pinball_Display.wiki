@@ -61,5 +61,9 @@ To make the display Barbie-themed, I taped pink construction paper to one side o
 <br>
 
 ## Integration (Step 5)
+<br>
+
+___
+### Next page: <a href="https://github.com/clairehopfensperger/ECE484_Pinball_Display/wiki/D.-Cost-Analysis">D. Cost Analysis</a>
 
 
