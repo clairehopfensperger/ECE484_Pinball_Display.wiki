@@ -46,7 +46,7 @@ Under each of the holes on the field is an IR sensor which is used to detect whe
 
 ## Machine Display
 I designed a pinball machine display by using Autodesk Fusion, and I laser-cut it out of clear acrylic at Miami University's Makerspace. I taped pink construction paper to one side of the display and I placed vinyl Barbie stickers that I designed and cut out at the Makerspace on the opposite side of the display. The rectangle cut out in the middle is for the LCD.
-<br><br>
+<br>
 
 <p align = "center">
   <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/display_v3.JPG" width = 600>
@@ -57,20 +57,22 @@ I designed a pinball machine display by using Autodesk Fusion, and I laser-cut i
 
 ## Decorated Pinball Machine
 In order to fully convey the Barbie theme my group was going for, we decorated the exterior of the pinball machine using pink construction paper, the vinyl stickers I created at the Makerspace, pink gemstones from Dollar Tree, and a printed picture of the Barbie Dream House.
-<br><br>
+<br>
 
 <p align = "center">
   <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/setup_v2_0.JPG" height = 600>
   <br>
   Front view of the Barbie pinball machine.
-</p>
-<br>
+  <br><br>
 
-<p align = "center">
   <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/setup_v2_1.JPG" height = 400>
+  <br>
+  Left view of the Barbie pinball machine.
+  <br><br>
+
   <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/setup_v2_2.JPG" height = 400>
   <br>
-  Left and right views of the Barbie pinball machine.
+  Right view of the Barbie pinball machine.
 </p>
 <br>
 
