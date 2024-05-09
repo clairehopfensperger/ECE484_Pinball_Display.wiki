@@ -56,7 +56,7 @@ I designed a pinball machine display by using Autodesk Fusion, and I laser-cut i
 <br>
 
 ## Decorated Pinball Machine
-In order to fully convey the Barbie theme my group was going for, we decorated the exterior of the pinball machine using pink construction paper, the vinyl stickers I created at the Makerspace, pink gemstones from Dollar Tree, and a printed picture of the Barbie Dream House.
+In order to fully convey the Barbie theme my group was going for, we decorated the exterior of the pinball machine using pink construction paper, the vinyl stickers I created at the Makerspace, pink pipe cleaners, pink gemstones from Dollar Tree, and a printed picture of the Barbie Dream House.
 <br>
 
 <p align = "center">
