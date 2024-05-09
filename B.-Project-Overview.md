@@ -8,3 +8,10 @@ I created the game logic for my group's Barbie pinball machine, established a wa
 - Ball drop detection using IR sensors
 - Machine display made of acrylic and vinyl stickers
 - Decorated machine with pink paper, assorted Barbie stickers, and gems.
+<br>
+
+## SPI Communication Protocol
+
+### What is SPI?
+SPI (
+
