@@ -37,8 +37,32 @@ The "Child" display Arduino runs the majority of the game logic. This Arduino co
 <br><br><br>
 
 ## LCD Screen
-The LCD screen communicates information to the player. Its first message says "Welcome to Barbie Pinball!", next it shows "LEVEL 1!!", then it includes the main information of how many points the player needs to reach the next level ("Goal: #"), what level the player is current on ("LVL: #"), and how much time the player has to reach the next level ("Time: #"). If the player gets the goal points before the timer runs out, the player advances and the LCD shows what level the player advances to ("LEVEL #!!") before returning to the main screen with all the information listed previously. When the timer runs out, the LCD displays "Game over! Top LVL: #" with the highest level the player reached.
-<br><br><br>
+The LCD screen communicates information to the player. Its first message says `Welcome to Barbie Pinball!`, next it shows `LEVEL 1!!`, then it includes the main information of how many points the player needs to reach the next level (`Goal: #`), what level the player is current on (`LVL: #`), and how much time the player has to reach the next level (`Time: #`). If the player gets the goal points before the timer runs out, the player advances and the LCD shows what level the player advances to (`LEVEL #!!`) before returning to the main screen with all the information listed previously. When the timer runs out, the LCD displays `Game over! Top LVL: #` with the highest level the player reached.
+<br>
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/LCD_0.JPG" width = 600>
+  <br>
+  LCD Screen: Welcome message.
+  <br><br>
+
+  <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/LCD_1.JPG" width = 600>
+  <br>
+  LCD Screen: Level announcement.
+  <br><br>
+
+  <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/LCD_2.JPG" width = 600>
+  <br>
+  LCD Screen: Main screen with game information.
+  <br><br>
+
+  <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/LCD_2.JPG" width = 600>
+  <br>
+  LCD Screen: End game message with top level reached.
+</p>
+<br>
+
+<br><br>
 
 ## Ball Drop Detection
 Under each of the holes on the field is an IR sensor which is used to detect when the ball falls through. The IR sensors are active low, so they always return a 1 until they are triggered and then return a 0. The IR sensors were simple to set up as they only have three pins and connect directly to power, ground, and an Arduino digital pin. The IR sensor setup image below is from [here](https://circuitdigest.com/microcontroller-projects/interfacing-ir-sensor-module-with-arduino).
