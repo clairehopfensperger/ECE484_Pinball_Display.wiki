@@ -56,7 +56,7 @@ The LCD screen communicates information to the player. Its first message says `W
   LCD Screen: Main screen with game information.
   <br><br>
 
-  <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/LCD_2.JPG" width = 600>
+  <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/LCD_3.JPG" width = 600>
   <br>
   LCD Screen: End game message with top level reached.
 </p>
