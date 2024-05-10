@@ -38,3 +38,7 @@ In order to adequately implement the game play with the pinball machine, I plan 
 - I2C OLED Display Module
 - Buzzers or speakers
 - Colorful LEDs
+<br>
+
+___
+### Next page: <a href="https://github.com/clairehopfensperger/ECE484_Pinball_Display/wiki/B.-Project-Overview">B. Project Overview</a>
