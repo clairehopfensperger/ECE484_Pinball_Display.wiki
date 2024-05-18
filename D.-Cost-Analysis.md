@@ -1,4 +1,8 @@
 ## Work Breakdown
+Below is a table specifically outlining all of my time spent on this project including the tasks I completed.
+<br><br>
+
+
 | Date | Start Time | End Time | Total Time | Task |
 |------|------------|----------|------------|------|
 | 4/11/2024 | 10:00:00 | 12:00:00 | 2:00:00 | Basic SPI on Arduino
@@ -23,9 +27,31 @@
   | 16:45:00 | 17:20:00 | 0:35:00 | Finish game logic
   | 17:20:00 | 19:15:00 | 1:55:00 | Decorate and test pinball machine
 5/9/2024 | 10:15:00 | 12:00:00 | 1:45:00 | Documentation, testing, demo
-  |   |   |   | documentation
-  |   | Total: | 30:55:00 |  
+  | 13:00:00 | 15:30:00 | 2:30:00 | Documentation
+  | 16:30:00 | 16:45:00 | 0:15:00 | "
+5/14/2024 | 13:00:00 | 13:20:00 | 0:20:00 | "
+5/16/2024 | 23:40:00 | 24:15:00 | 0:35:00 | "
+5/17/2024 | 19:45:00 | 22:00:00 | 2:15:00 | "
+  |   | Total: | 34:35:00 |  
 
 <br>
 
 ## Cost Breakdown
+Below is a breakdown of the cost of materials for this project.
+<br><br>
+
+Item | Quantity | Unit Cost | Total Cost
+-- | -- | -- | --
+Arduino UNO R3 | 2 | $27 | $54
+Breadboard | 2 | $2 | $4
+IR Sensors (10 pc) | 1 | $9 | $9
+Jumper Wires (Assorted) | 1 | $6 | $6
+Resistors (Assorted) | 1 | $5 | $5
+Craft Materials (Free) | 1 | $0 | $0
+Pink Gems | 2 | $1.25 | $2.50
+  |   | Total: | $81
+<br>
+
+
+___
+### Return to Home Page: <a href="https://github.com/clairehopfensperger/ECE484_Pinball_Display/wiki">Home</a>
