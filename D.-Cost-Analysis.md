@@ -42,14 +42,15 @@ Below is a breakdown of the cost of materials for this project.
 
 Item | Quantity | Unit Cost | Total Cost
 -- | -- | -- | --
-Arduino UNO R3 | 2 | $27 | $54
-Breadboard | 2 | $2 | $4
-IR Sensors (10 pc) | 1 | $9 | $9
-Jumper Wires (Assorted) | 1 | $6 | $6
-Resistors (Assorted) | 1 | $5 | $5
-Craft Materials (Free) | 1 | $0 | $0
+Arduino UNO R3 | 2 | $27.00 | $54.00
+Breadboard | 2 | $2.00 | $4.00
+IR Sensors (10 pc) | 1 | $9.00 | $9.00
+Jumper Wires (Assorted) | 1 | $6.00 | $6.00
+Resistors (Assorted) | 1 | $5.00 | $5.00
+Craft Materials (Free) | 1 | $0.00 | $0.00
 Pink Gems | 2 | $1.25 | $2.50
-  |   | Total: | $81
+  |   | Total: | $80.50
+
 <br>
 
 
