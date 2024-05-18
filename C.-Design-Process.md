@@ -93,7 +93,20 @@ Once the ball detection was working, I could connect the display, field, and gam
 <br>
 
 // ***Tinkercad pic and schematic of display arduino setup
+
 <br>
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/final_SPI_setup.png" width = 600>
+  <br>
+  Tinkercad visual circuit setup for final integration design.
+  <br><br>
+
+  <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/final_SPI_setup_schematic.png" width = 600>
+  <br>
+  Tinkercad schematic for final integration design.
+</p>
+<br><br>
 
 
 ## Revisions (Step 6)
