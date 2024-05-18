@@ -47,8 +47,10 @@ Breadboard | 2 | $2.00 | $4.00
 IR Sensors (10 pc) | 1 | $9.00 | $9.00
 Jumper Wires (Assorted) | 1 | $6.00 | $6.00
 Resistors (Assorted) | 1 | $5.00 | $5.00
-Craft Materials (Free) | 1 | $0.00 | $0.00
-Pink Gems | 2 | $1.25 | $2.50
+Acrylic |   | $0.00 | $0.00
+Vinyl Stickers |   | $0.00 | $0.00
+Cardboard |   | $0.00 | $0.00
+Craft Materials |   | $0.00 | $2.50
   |   | Total: | $80.50
 
 <br>
