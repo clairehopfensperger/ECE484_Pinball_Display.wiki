@@ -1,5 +1,5 @@
 ## Project Overview
-For my group's Barbie pinball machine, I designed and made the display, created pinball game logic, established a way to communicate between the display and the game field, implemented ball drop detection on the field, and helped decorate the machine.
+For my group's Barbie pinball machine, I designed and made the display, created pinball game logic, established a way to communicate between the display and the game field, implemented ball drop detection on the field, and helped decorate the machine. Check out the entire pinball machine project [here](https://github.com/clairehopfensperger/ECE484_Pinball_Machine)!
 <br><br>
 
 ## Main Features
