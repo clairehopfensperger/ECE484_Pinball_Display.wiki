@@ -32,7 +32,7 @@ Below is a table specifically outlining all of my time spent on this project inc
 5/14/2024 | 13:00:00 | 13:20:00 | 0:20:00 | "
 5/16/2024 | 23:40:00 | 24:15:00 | 0:35:00 | "
 5/17/2024 | 19:45:00 | 22:00:00 | 2:15:00 | "
-  |   | Total: | 34:35:00 |  
+  |   | Total: | 36:50:00 |  
 
 <br>
 
